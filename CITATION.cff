@@ -3,9 +3,12 @@ message: "If you use this software, please cite it as below."
 type: software
 title: "Diagnosing proxy-induced near-saturation in GeneActivity-based peak-gene coupling: a reproducible protocol and transferable risk score"
 authors:
-  - family-names: "TODO"
-    given-names: "TODO"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Niu"
+    given-names: "Xiaoyu"
+    affiliation: "College of Science, Inner Mongolia Agricultural University, Hohhot 010018, PR China"
+  - family-names: "Feng"
+    given-names: "Yonge"
+    affiliation: "College of Science, Inner Mongolia Agricultural University, Hohhot 010018, PR China"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24704700"
