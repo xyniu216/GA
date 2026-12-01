@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Diagnosing proxy-induced near-saturation in GeneActivity-based peak-gene coupling: a reproducible protocol and transferable risk score"
+authors:
+  - family-names: "TODO"
+    given-names: "TODO"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+# identifiers:
+#   - type: doi
+#     value: "TODO: Zenodo DOI"
+license: MIT

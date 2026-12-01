@@ -1,0 +1,17 @@
+# data and large artefacts (not redistributed)
+01_data/*
+!01_data/README.md
+logs/
+figures/
+__pycache__/
+*.pyc
+*.qs
+*.rds
+*.rda
+*.h5ad
+*.bw
+*.bigwig
+*.bed.gz
+.DS_Store
+*.tar
+*.zip

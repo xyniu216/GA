@@ -1,0 +1,4 @@
+analysis,peaks_n,direct_overlap,window50kb
+"ESR1 ChIP-Atlas SRX003937 (breast, hg19)",757,0/56,1/56
+"ESR1 ChIP-Atlas SRX003938 (breast, hg19)",10479,0/56,21/56
+"consensus (both experiments, ±50kb)",,0/56,0/56

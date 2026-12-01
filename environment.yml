@@ -1,0 +1,22 @@
+name: scatca
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.4.3
+  - r-seurat=5.5.1
+  - r-seuratobject=5.4.0
+  - r-signac=1.16.0
+  - bioconductor-limma=3.62.1
+  - r-harmony=2.0.5
+  - r-lme4
+  - r-data.table
+  - r-ggplot2
+  - python=3.14
+  - numpy=2.5.2
+  - pip
+  - pip:
+      - scikit-learn
+# Notes:
+# - MAGMA was run as the standalone binary (https://ctg.cncr.nl/software/magma).
+# - For a fully locked package list, run: micromamba env export -n scatca
