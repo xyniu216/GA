@@ -6,7 +6,7 @@ authors:
   - family-names: "TODO"
     given-names: "TODO"
     # orcid: "https://orcid.org/0000-0000-0000-0000"
-# identifiers:
-#   - type: doi
-#     value: "TODO: Zenodo DOI"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24704700"
 license: MIT
